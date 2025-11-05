@@ -124,3 +124,7 @@ const enrichedPlaces = places.map((place) => {
 ## Note on API Usage
 
 Ensure you comply with the usage terms and conditions of each API. Monitor your API usage to avoid exceeding rate limits or incurring unexpected costs, especially for the Google Places API.
+
+https://iplocatorapp.netlify.app/
+<img width="1897" height="933" alt="image" src="https://github.com/user-attachments/assets/7ccadf1f-cb6a-462a-abb1-d340f6f8a75d" />
+
